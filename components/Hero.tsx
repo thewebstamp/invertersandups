@@ -49,7 +49,7 @@ const Hero = () => {
                                 See Products
                             </a>
                             <Button variant="secondary" className="text-base sm:text-lg">
-                                Make an Enquiry
+                                Make Enquiry
                             </Button>
                         </div>
 

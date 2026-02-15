@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "deep cycle batteries",
     "PowerGrid Nigeria",
   ],
-  authors: [{ name: "Inverters & UPS", url: "https://invertersandups.com" }],
+  authors: [{ name: "Inverters & UPS", url: "https://invertersandups.vercel.app" }],
   creator: "Inverters & UPS",
   publisher: "Inverters & UPS",
   formatDetection: {
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://invertersandups.com"),
+  metadataBase: new URL("https://invertersandups.vercel.app"),
   alternates: {
     canonical: "/",
   },
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     title: "Inverters & UPS – Premium Backup Power Solutions Nigeria",
     description:
       "Lagos-based supplier of inverters, UPS systems, batteries & solar-compatible systems. Nationwide delivery & installation.",
-    url: "https://invertersandups.com",
+    url: "https://invertersandups.vercel.app",
     siteName: "Inverters & UPS Nigeria",
     images: [
       {
